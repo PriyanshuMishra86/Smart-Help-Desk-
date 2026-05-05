@@ -1,0 +1,22 @@
+# PHP / XAMPP
+vendor/
+uploads/
+*.log
+*.cache
+*.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Composer
+composer.lock
+
+# OS files
+desktop.ini
+
+# Build / temporary files
+node_modules/

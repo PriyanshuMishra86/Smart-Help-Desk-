@@ -52,7 +52,7 @@ Built purely with Vanilla CSS, the application features a stunning **Glassmorphi
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/smart-campus-helpdesk.git
+   git clone https://github.com/PriyanshuMishra86/smart-campus-helpdesk.git
    ```
 2. **Setup the Database**
    - Create a new MySQL database named `smart Campus`.
